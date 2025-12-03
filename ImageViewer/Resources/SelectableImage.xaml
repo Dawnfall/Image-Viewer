@@ -1,0 +1,19 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    
+    <DataTemplate x:Key="ImageItemTemplate">
+        <Border BorderBrush="Gray" BorderThickness="1" Padding="4">
+            <StackPanel Orientation="Vertical">
+                <!-- Image -->
+                <Image Source="{Binding Image}" 
+                       Width="150" Height="150" 
+                       Stretch="UniformToFill"/>
+                <!-- Label under the image -->
+                <TextBlock Text="{Binding Name}" 
+                           HorizontalAlignment="Center"
+                           Margin="0,4,0,0"/>
+            </StackPanel>
+        </Border>
+    </DataTemplate>
+    
+</ResourceDictionary>
